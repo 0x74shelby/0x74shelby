@@ -1,4 +1,4 @@
-<h1 align="center">0x74shelby — Security Engineer Portfolio</h1>
+<h1 align="center">0x74shelby — Security Engineer </h1>
 
 <p align="center">
   <em>Penetration testing · Red teaming · CTF writeups · Malware research</em><br/>
