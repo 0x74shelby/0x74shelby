@@ -11,9 +11,9 @@
 
 Hey — I'm **0x74shelby**. I've spent the last three years doing offensive security: black-box, grey-box, and white-box pentesting, Active Directory attacks, web-app exploitation, and the occasional malware deep-dive when something old and weird catches my attention (the 1986 Brain virus post in `/blog` started exactly that way).
 
-This repo is the source for [**0x74shelby.pages.dev**](https://0x74shelby.pages.dev) — a hand-coded static site. No framework, no tracking. Every page is a single HTML file you can open in a browser and read. Tailwind is precompiled to a static stylesheet (`npm run build:css`) rather than pulled from a CDN at runtime — one build step, still no server, no framework. I wanted the code to be as honest as the writeups.
+My work lives on [**0x74shelby.pages.dev**](https://0x74shelby.pages.dev), a hand-coded static site. No framework, no tracking. Every page is a single HTML file you can open in a browser and read. Tailwind is precompiled to a static stylesheet rather than pulled from a CDN at runtime. I wanted the code to be as honest as the writeups.
 
-Five entry points:
+Four entry points:
 
 - 🏠 **Home** → hero, capabilities, pentest projects → [`index.html`](https://0x74shelby.pages.dev/index.html)
 - 📝 **Blog** → long-form malware &amp; security research → [`blog.html`](https://0x74shelby.pages.dev/blog.html)
@@ -69,9 +69,27 @@ Seven long-form deep-dives on real-world security incidents, malware history, an
 
 ---
 
+## Projects
+
+| Project | What it is |
+|---|---|
+| [**CyberSec-Arsenal-50**](https://github.com/0x74shelby/CyberSec-Arsenal-50) | 50 hands-on cybersecurity projects in Python, from password checkers and port scanners to an IDS, a WAF, MFA, a SIEM dashboard and DNS spoofing. Each one has its own README and a diagram of how it works. |
+| [**Pentest Reports**](https://github.com/0x74shelby/pentestreports) | Executive, Complete and Remediation reports for three lab engagements, scored with CVSS and mapped to CWE and MITRE ATT&CK |
+| [**UTM Import Guide**](https://utm-import.pages.dev) | Step-by-step wizard for running VulnHub boxes in UTM on Apple Silicon |
+
+---
+
 ## Pentest Assessments
 
-Three real engagements with full PDF reports on my [Reports repo](https://github.com/0x74shelby/pentestreports):
+Three lab engagements against custom-built machines (the client companies in the reports are fictional), each published as an Executive, Complete and Remediation report in my [Reports repo](https://github.com/0x74shelby/pentestreports):
+
+| Report | Type | Risk | Findings |
+|---|---|---|---|
+| [BLINDERS](https://github.com/0x74shelby/pentestreports/tree/main/BLINDERS) | External red team · Black box | Critical | 2 Critical · 3 High · 1 Medium |
+| [DEMON](https://github.com/0x74shelby/pentestreports/tree/main/DEMON) | Network & web app · Grey box | Critical | 2 Critical · 3 High · 3 Medium |
+| [KGF](https://github.com/0x74shelby/pentestreports/tree/main/KGF) | Internal multi-segment · White box | Critical | 1 Critical · 4 High · 2 Medium |
+
+Walkthroughs on the site:
 
 | Project | Type | Difficulty | What it tested |
 |---|---|---|---|
@@ -132,6 +150,8 @@ Give it a read before you attempt any of the writeups — a lot of the "why can'
 - 💻 **GitHub** — [@0x74shelby](https://github.com/0x74shelby)
 - 🐦 **Twitter / X** — [@0x74shelby](https://x.com/0x74shelby)
 - 📄 **Reports archive** — [github.com/0x74shelby/pentestreports](https://github.com/0x74shelby/pentestreports)
+- 🧰 **Projects** — [github.com/0x74shelby/CyberSec-Arsenal-50](https://github.com/0x74shelby/CyberSec-Arsenal-50)
+- 📧 **Email** — 0x74shelby@tuta.io
 
 DMs on LinkedIn are open — red-team work, pentest engagements, or if you just want to ask how I rooted KGF.
 
